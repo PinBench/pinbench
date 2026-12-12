@@ -131,8 +131,10 @@ FirebaseTelemetry _measurementProtocolTelemetry(
 
 /// Switches every Firebase SDK's collection on or off together.
 ///
-/// Crash reports and performance traces are never sent from a debug build,
-/// whatever the answer — they would be noise from the developer's machine.
+/// Analytics, crash reports and performance traces are never sent from a debug
+/// build, whatever the answer — they would be noise from the developer's
+/// machine, counted as real users. Use a profile or release build to see
+/// events arrive.
 class _FirebaseTelemetryControl(
   @override final String privacyPolicyUrl,
   final void Function(AnalyticsService analytics) _onAnalyticsOn,
@@ -161,10 +163,10 @@ class _FirebaseTelemetryControl(
 
   /// The SDK instance is created only once the user agrees: on the web,
   /// creating it is what starts collecting (page views), so an install that has
-  /// not answered, or declined, never touches it.
+  /// not answered, or declined, never touches it. Neither does a debug build.
   void _analyticsConsent(bool granted) {
     if (!TelemetrySupport.analytics) return;
-    if (granted) {
+    if (granted && !kDebugMode) {
       final instance = FirebaseAnalytics.instance;
       _analyticsSlot.instance ??= FirebaseAnalyticsBackend(instance);
       unawaited(instance.setAnalyticsCollectionEnabled(true).catchError((Object _) {}));
