@@ -11,7 +11,7 @@
 #define AppName "PinBench"
 #define AppPublisher "Burhan Khanzada"
 #define AppExeName "pinbench.exe"
-#define AppUrl "https://pinbench.web.app"
+#define AppUrl "https://pinbench.dev"
 
 #ifndef AppVersion
   #define AppVersion "0.0.0"

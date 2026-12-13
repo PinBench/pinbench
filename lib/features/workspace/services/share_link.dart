@@ -11,7 +11,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 // ignore: do_not_use_environment
 const _fallbackOrigin = String.fromEnvironment(
   'SHARE_LINK_ORIGIN',
-  defaultValue: 'https://pinbench.web.app',
+  defaultValue: 'https://pinbench.dev',
 );
 
 /// The URL that opens project [projectId].

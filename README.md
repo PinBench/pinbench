@@ -18,9 +18,9 @@ over-driven instead of the mistake being silently ignored.
 
 Works fully offline on desktop. No account required.
 
-**[Try it in your browser →](https://pinbench.web.app/app/)**
-&nbsp;·&nbsp; [What it is](https://pinbench.web.app/)
-&nbsp;·&nbsp; [Download for desktop](https://pinbench.web.app/download)
+**[Try it in your browser →](https://pinbench.dev/app/)**
+&nbsp;·&nbsp; [What it is](https://pinbench.dev/)
+&nbsp;·&nbsp; [Download for desktop](https://pinbench.dev/download)
 
 ![The circuit canvas: an Arduino Uno wired across a breadboard to three LEDs, three push buttons, a piezo buzzer and a microphone module](.github/readme/canvas-light.jpg)
 

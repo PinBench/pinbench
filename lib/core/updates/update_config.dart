@@ -29,7 +29,7 @@ abstract final class UpdateConfig {
   // ignore: do_not_use_environment
   static const downloadPageUrl = String.fromEnvironment(
     'DOWNLOAD_PAGE_URL',
-    defaultValue: 'https://pinbench.web.app/download',
+    defaultValue: 'https://pinbench.dev/download',
   );
 
   /// The changelog on the web, which the Release Notes tab's "View online"

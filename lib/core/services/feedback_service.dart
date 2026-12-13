@@ -10,7 +10,7 @@ import '../utils/logger.dart';
 
 class FeedbackService {
   static const _log = AppLogger('app.feedback');
-  static const _supportEmail = 'support@example.com';
+  static const _supportEmail = 'info@pinbench.dev';
 
   /// Optional analytics callback fired when feedback is sent (or fails).
   static void Function()? onFeedbackSent;
