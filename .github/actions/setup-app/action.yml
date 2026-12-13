@@ -24,6 +24,14 @@ runs:
       shell: bash
       run: git submodule update --init --recursive
 
+    # windows-latest images from December 2026 no longer ship unzip, which
+    # flutter-action's setup.sh needs to unpack the SDK (exit 127). Git Bash
+    # has no package manager, so take it from Chocolatey, which the image has.
+    - name: Install unzip (Windows)
+      if: runner.os == 'Windows'
+      shell: bash
+      run: command -v unzip >/dev/null || choco install unzip --no-progress -y
+
     - name: Set up Flutter
       uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
       with:
